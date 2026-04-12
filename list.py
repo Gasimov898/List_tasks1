@@ -119,10 +119,91 @@
 ##else:
 ##    print(f" List1= {a} List2 = {b} Cavab: ortaq var")
 
+##Task10
+##import random
+##c=0
+##d=[]
+##a= [int(x) for x in input().split()]
+##b= [int(x) for x in input().split()]
+##for i in range(0,len(a)):
+##    if a[i]==b[i]:
+##        c=c+1
+##        d=d+[a[i]]
+##print(f" Tekrarlanan elementlər: {d}")
+##print(f" Eyni indeksde yerleshen eyni elementlerin sayi = {c}")
+        
+##Task11
+##a= [int(x) for x in input().split()]
+##b= []
+##for i in range(1,len(a)):
+##    b= b+[a[i]]
+##b=b+[a[0]]
+##print(a)
+##print(b)
+
+##Task 12
+##a = [ (x) for x in input().split() ]
+##b = [ int(x) for x in input().split() ]
+##c = []
+##d = []
+##for i in range(0,len(a)):
+##    d = d + [a[i]] + [b[i]]
+##    c = c + [d]
+##    d = []
+##print(c)
+
+##Task 13
+##a = [int(x) for x in input().split()]
+##print("List:",a)
+##s = 0
+##for i in a:
+##    if i%2==1:
+##        s = s + i
+##    else:
+##        print(f" ilk cüt ədədinə qədər olan cəm: {s}")
+##        break
+
+##Task 14
+##import random
+##n= int(input())
+##a= [random.randint(10,50)for i in range(n)]
+##print(f"Listin ölçüsü n: {n}")
+##print(f"List1 = {a}")
+##b= []
+##for i in a:
+##    if int(i**(0.5))==i**(0.5):
+##        b = b + [i]
+##print(f"List2 = {b}")
+
+##Task 15
+##import random
+##n= int(input())
+##a = [random.randint(100,999) for i in range (n)]
+##b=[]
+##print("List1:",a)
+##for i in a:
+##    c = i%10
+##    d = (i//10)%10
+##    if abs(c-d)%2==1 and (c+d)%2==1:
+##        b = b + [i]
+##print("List2:",b)
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+   
+    
 
 
 
